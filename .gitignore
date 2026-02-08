@@ -1,0 +1,63 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- PyCharm (JetBrains) ---
+# Dossier de configuration du projet (souvent personnel)
+.idea/
+# Si tu préfères partager la config sauf tes préférences perso, décommente la ligne ci-dessus et commente celles-ci :
+# .idea/workspace.xml
+# .idea/tasks.xml
+# .idea/usage.statistics.xml
+# .idea/dictionaries
+# .idea/shelf
+
+# --- Virtual Environments (Venv) ---
+# Noms courants pour les environnements virtuels
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Kodi Addon Specific ---
+# Fichiers zip générés pour l'installation
+*.zip
+# Fichiers de log Kodi si tu testes en local/mock
+kodi.log
+*.log
+
+# --- OS Specific ---
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS (au cas où tu as des collaborateurs sur Mac)
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- VS Code (au cas où) ---
+.vscode/

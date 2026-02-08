@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.mycanal" version="1.0.0" name="MyCanal" provider-name="migz3rrr">
+    <requires>
+        <import addon="script.module.requests"/>
+        <import addon="script.module.inputstreamhelper"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="main.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="serverHTTP.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">http://www.canalplus.com/fr</summary>
+        <description lang="en">http://www.canalplus.com/fr</description>
+        <disclaimer lang="en">A private use only.</disclaimer>
+        <language></language>
+        <platform>all</platform>
+        <license>GNU GENERAL PUBLIC LICENSE. Version 2, June 1991</license>
+        <forum></forum>
+        <website></website>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+        <news>
+            ...
+        </news>
+    </extension>
+</addon>
